@@ -131,10 +131,10 @@ window.SITE = {
         name: { en: "Fe Reghef", ar: "في رغيف" },
         meta: { en: "Menu site · concept · live", ar: "موقع منيو · نموذج · لايف" },
         blurb: {
-          en: "137 items in 26 sections, taken off a printed menu and put on a phone screen with the prices intact.",
-          ar: "١٣٧ صنف في ٢٦ قسم، اتاخدوا من منيو مطبوع واتحطوا على شاشة موبايل بأسعارهم."
+          en: "68 items in 9 sections, taken off a printed menu and put on a phone screen with the prices intact.",
+          ar: "٦٨ صنف في ٩ أقسام، اتاخدوا من منيو مطبوع واتحطوا على شاشة موبايل بأسعارهم."
         },
-        tags: { en: ["137 items", "26 sections", "Arabic"], ar: ["١٣٧ صنف", "٢٦ قسم", "عربي"] },
+        tags: { en: ["68 items", "9 sections", "Arabic"], ar: ["٦٨ صنف", "٩ أقسام", "عربي"] },
         img: "reghef.jpg",
         link: "https://tarek-hossam-telecom.github.io/fe-reghef/"
       },
