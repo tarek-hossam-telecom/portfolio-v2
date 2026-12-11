@@ -529,12 +529,14 @@ html[lang="ar"] .hero-note{letter-spacing:0}
   color:var(--fg-3);opacity:0;animation:introFade .7s ease .08s forwards}
 .intro-name{margin-top:22px;font-family:var(--disp);font-size:clamp(54px,13.5vw,116px);line-height:.94;
   letter-spacing:-.04em;color:var(--fg)}
-.intro-name span{display:block;overflow:hidden;padding:.28em 0 .18em;margin:-.28em 0 -.18em}
-.intro-name span > i{display:block;font-style:normal;transform:translateY(114%);
+.intro-name > span{display:block;overflow:hidden;padding:.28em 0 .18em;margin:-.28em 0 -.18em}
+.intro-name > span > i{display:block;font-style:normal;transform:translateY(114%);
   animation:introUp 1s cubic-bezier(.19,1,.22,1) forwards}
-.intro-name span:nth-child(1) > i{animation-delay:.1s}
-.intro-name span:nth-child(2){margin-top:-.04em}
-.intro-name span:nth-child(2) > i{font-style:italic;letter-spacing:-.02em;animation-delay:.24s}
+.intro-name > span:nth-child(1) > i{animation-delay:.1s}
+.intro-name > span:nth-child(2){margin-top:-.04em}
+.intro-name > span:nth-child(2) > i{font-style:italic;letter-spacing:-.02em;animation-delay:.24s}
+.intro-name .cap{font-style:normal;display:inline-block;transform:skewX(-11deg) translateX(-.015em);
+  transform-origin:50% 100%}
 .intro-bar{height:1px;background:var(--brass);width:0;margin:26px auto 0;opacity:0;
   animation:introBar 1.05s cubic-bezier(.65,0,.35,1) .16s forwards}
 @keyframes introUp{to{transform:translateY(0)}}
@@ -599,6 +601,7 @@ body.ready .hero-foot{opacity:1;transform:none;transition-delay:.65s}
 html[lang="ar"] .hero-name .it,html[lang="ar"] .intro-name span:nth-child(2) > i{font-style:normal}
 html[lang="ar"] .hero-name .cap{transform:none}
 html[lang="ar"] .intro-name{letter-spacing:0}
+html[lang="ar"] .intro-name .cap{transform:none}
 
 /* ---------- responsive pass for new components ---------- */
 @media (max-width:900px){
