@@ -73,7 +73,7 @@ window.SITE = {
     linkLabel: { en: "Open live site", ar: "افتح الموقع" },
     share: { en: "Copy link", ar: "انسخ اللينك" },
     copied: { en: "Link copied", ar: "اتنسخ" },
-    clips: ["market", "zlevel", "fatak", "reghef", "donuts", "burger"],
+    clips: ["zlevel", "fatak", "reghef", "donuts", "burger"],
     items: [
       {
         id: "market",
