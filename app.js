@@ -51,7 +51,12 @@
     var inN1 = $("introN1"), inN2 = $("introN2"), inMeta = $("introMeta");
     if (inN1 && inN2) {
       inN1.textContent = nmWords[0] || "";
-      inN2.textContent = nmWords.slice(1).join(" ") || "";
+      var inLast = nmWords.slice(1).join(" ") || "";
+      if (lang === "en" && inLast) {
+        inN2.innerHTML = '<span class="cap">' + inLast.charAt(0) + "</span>" + inLast.slice(1);
+      } else {
+        inN2.textContent = inLast;
+      }
     }
     if (inMeta) inMeta.textContent = L(S.hero.place) || "";
     fill("heroA", esc(L(S.hero.lineA)));
