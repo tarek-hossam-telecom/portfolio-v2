@@ -232,5 +232,21 @@
 <script src="qr-1.js"></script>
 <script src="qr-2.js"></script>
 <script src="app.js"></script>
+
+<style id="pv2-hero-fix">
+.ticker-rail[data-dir="-1"]{display:none !important}
+@media (min-width:900px){
+  .hero{justify-content:center}
+  .hero-top{justify-content:center;gap:22px;margin-bottom:clamp(16px,2.6vh,30px)}
+  .hero-title{text-align:center;font-size:clamp(52px,8.6vw,126px);margin-bottom:clamp(18px,2.8vh,36px)}
+  .hero-body{grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:clamp(36px,5vw,80px);max-width:1120px;margin:0 auto;width:100%}
+  .hero-left{max-width:36ch;margin:0 auto;text-align:center}
+  .hero-cta{justify-content:center}
+  .hero-foot{max-width:1120px;margin-inline:auto;width:100%}
+  .portrait{width:clamp(210px,21vw,290px)}
+}
+</style>
+
 </body>
 </html>
+
