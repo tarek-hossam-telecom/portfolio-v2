@@ -91,7 +91,7 @@ window.SITE = {
         },
         img: "market-online.jpg",
         link: "https://amazo-xkquhwjx.manus.space/",
-        note: { en: "Runs today under the Amazo name.", ar: "شغّال حاليًا باسم أمازو." }
+        note: { en: "Runs today under the Market Online name.", ar: "شغّال حاليًا باسم ماركت أونلاين." }
       },
       {
         id: "zlevel",
@@ -280,3 +280,4 @@ window.SITE = {
     email: "mailto:tarekhossamb@gmail.com"
   }
 };
+
