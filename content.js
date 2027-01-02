@@ -82,20 +82,53 @@ window.SITE = {
         name: { en: "Market Online", ar: "ماركت أونلاين" },
         meta: { en: "Delivery marketplace · client work · live", ar: "ماركت توصيل · شغل عميل · لايف" },
         blurb: {
-          en: "A local delivery business that ran on a Facebook page and WhatsApp. I built the shop, the ordering system, the market panels and the admin, and delivered it in six hours.",
-          ar: "شغل توصيل محلي كان ماشي على صفحة فيسبوك وواتساب. عملت المتجر ونظام الطلبات وبانل الماركتات والإدارة، وسلّمته في ٦ ساعات."
+          en: "A local delivery business that ran on a Facebook page and WhatsApp. I built the shop, the ordering system, the market panels, the admin and the courier sign-up on a real database, and delivered it in six hours.",
+          ar: "شغل توصيل محلي كان ماشي على صفحة فيسبوك وواتساب. عملت المتجر ونظام الطلبات وبانل الماركتات والإدارة وتسجيل المناديب على قاعدة بيانات حقيقية، وسلّمته في ٦ ساعات."
         },
         tags: {
-          en: ["Cart & orders", "Market panels", "Cash on delivery", "Arabic"],
-          ar: ["سلة وأوردرات", "بانل للماركتات", "دفع عند الاستلام", "عربي"]
+          en: ["Cart & orders", "Market panels", "Courier sign-up", "Arabic"],
+          ar: ["سلة وأوردرات", "بانل للماركتات", "تسجيل مناديب", "عربي"]
         },
-        img: "market-online.jpg",
-        link: "https://amazo-xkquhwjx.manus.space/",
-        note: { en: "Runs today under the Market Online name.", ar: "شغّال حاليًا باسم ماركت أونلاين." }
+        img: "card-market.jpg",
+        link: "https://market-online-three.vercel.app"
+      },
+      {
+        id: "alamy",
+        n: "02",
+        shape: "wide",
+        name: { en: "El Alamy", ar: "العالمي" },
+        meta: { en: "Teaching platform · client work · live", ar: "منصة تعليمية · شغل عميل · لايف" },
+        blurb: {
+          en: "A teaching platform for a social-studies teacher in Alexandria: courses and groups, a notes and revision library, booking the admin confirms, student accounts, exams, notifications and a full dashboard.",
+          ar: "منصة تعليمية لمدرس دراسات اجتماعية في الإسكندرية: كورسات ومجموعات، ومكتبة مذكرات ومراجعات، وحجز الإدارة بتأكده، وحسابات طلاب، وامتحانات وإشعارات، ولوحة إدارة كاملة."
+        },
+        tags: {
+          en: ["Courses & groups", "Booking", "Student accounts", "Admin dashboard"],
+          ar: ["كورسات ومجموعات", "حجز", "حسابات طلاب", "لوحة إدارة"]
+        },
+        img: "card-alamy.jpg",
+        link: "https://el-alamy.vercel.app"
+      },
+      {
+        id: "lavera",
+        n: "03",
+        shape: "wide",
+        name: { en: "LAVÉRA", ar: "LAVÉRA" },
+        meta: { en: "Marketplace · client work · live", ar: "ماركت · شغل عميل · لايف" },
+        blurb: {
+          en: "A women's lifestyle and wedding marketplace: a directory for halls, salons and photographers plus a shop for fashion and bridal, with vendor and admin dashboards, bookings and a cashback wallet. Arabic RTL first. Sample data until the owner opens it.",
+          ar: "ماركت لايف ستايل وأفراح: دليل لقاعات وصالونات ومصورين، ومتجر موضة وفساتين، مع لوحة تاجر ولوحة إدارة، وحجز، ومحفظة كاش باك. عربي RTL الأول. بيانات تجريبية لحد ما صاحب المشروع يفتحها."
+        },
+        tags: {
+          en: ["Directory + shop", "Vendor & admin", "Cashback", "Arabic RTL"],
+          ar: ["دليل ومتجر", "تاجر وإدارة", "كاش باك", "عربي RTL"]
+        },
+        img: "card-lavera.jpg",
+        link: "https://lavera-lac.vercel.app"
       },
       {
         id: "zlevel",
-        n: "02",
+        n: "04",
         shape: "wide",
         name: { en: "Z-Level", ar: "Z-Level" },
         meta: { en: "Product · engineering learning platform · live", ar: "منتج · منصة تعلّم هندسة · لايف" },
@@ -111,8 +144,53 @@ window.SITE = {
         link: "https://tarek-hossam-telecom.github.io/"
       },
       {
+        id: "hodoor",
+        n: "05",
+        shape: "wide",
+        name: { en: "Hodoor", ar: "حضور" },
+        meta: { en: "Own product · attendance system · live", ar: "منتج خاص · سيستم حضور · لايف" },
+        blurb: {
+          en: "An attendance and absence (حرمان) system for institutes and colleges, built to be sold: every institute signs up on its own with its students, groups, schedule, attendance, fees, receipts, parent messages and reports, plus a separate panel for the platform owner.",
+          ar: "سيستم حضور وغياب (حرمان) للمعاهد والكليات، معمول للبيع: كل معهد بيسجل لوحده وبقى ليه طلبته ومجموعاته وجدوله وحضوره ورسومه وإيصالاته ورسائل أولياء الأمور وتقاريره، ولوحة منفصلة لصاحب المنصة."
+        },
+        tags: {
+          en: ["Multi-institute", "Attendance", "Fees & receipts", "Reports"],
+          ar: ["معاهد متعددة", "حضور", "رسوم وإيصالات", "تقارير"]
+        },
+        img: "card-hodoor.jpg",
+        link: "https://hodoor.onrender.com"
+      },
+      {
+        id: "amessa",
+        n: "06",
+        shape: "phone",
+        name: { en: "Am Essa", ar: "عم عيسى" },
+        meta: { en: "Menu site · charcoal grill · live", ar: "موقع منيو · مشويات · لايف" },
+        blurb: {
+          en: "A charcoal-grill restaurant with two branches. 80 dishes across 12 sections, rebuilt for a phone: weights and portions on the grill platters, prices kept as they are on the printed menu, and an order that arrives in WhatsApp already written.",
+          ar: "مطعم مشويات على الفحم بفرعين. ٨٠ صنف في ١٢ قسم، اتعملوا من جديد للموبايل: الأوزان والتقطيع على أطباق المشويات، والأسعار زي المنيو المطبوع، وأوردر بيوصل واتساب مكتوب جاهز."
+        },
+        tags: { en: ["80 dishes", "12 sections", "2 branches"], ar: ["٨٠ صنف", "١٢ قسم", "فرعين"] },
+        img: "card-amessa.jpg",
+        link: "https://tarek-hossam-telecom.github.io/am-essa/"
+      },
+      {
+        id: "marroosh",
+        n: "07",
+        shape: "phone",
+        name: { en: "Marroosh", ar: "مروش" },
+        meta: { en: "Café menu · live", ar: "منيو كافيه · لايف" },
+        blurb: {
+          en: "A café in the first residential district of Borg El Arab. 61 items across 6 sections on a black and silver menu built to be read one-handed.",
+          ar: "كافيه في الحي السكني الأول ببرج العرب. ٦١ صنف في ٦ أقسام على منيو أسود وسيلفر بيتقري بإيد واحدة."
+        },
+        tags: { en: ["61 items", "6 sections", "Café"], ar: ["٦١ صنف", "٦ أقسام", "كافيه"] },
+        img: "card-marroosh.jpg",
+        link: "https://tarek-hossam-telecom.github.io/marroosh/"
+      },
+      {
         id: "fatak",
-        n: "03",
+        n: "08",
         shape: "phone",
         name: { en: "Fatak", ar: "فتّاك" },
         meta: { en: "Menu site · concept · live", ar: "موقع منيو · نموذج · لايف" },
@@ -126,7 +204,7 @@ window.SITE = {
       },
       {
         id: "reghef",
-        n: "04",
+        n: "09",
         shape: "phone",
         name: { en: "Fe Reghef", ar: "في رغيف" },
         meta: { en: "Menu site · concept · live", ar: "موقع منيو · نموذج · لايف" },
@@ -140,7 +218,7 @@ window.SITE = {
       },
       {
         id: "donuts",
-        n: "05",
+        n: "10",
         shape: "phone",
         name: { en: "OH! Donuts", ar: "أوه دونتس" },
         meta: { en: "Menu site · concept · live", ar: "موقع منيو · نموذج · لايف" },
@@ -154,7 +232,7 @@ window.SITE = {
       },
       {
         id: "burger",
-        n: "06",
+        n: "11",
         shape: "phone",
         name: { en: "Za Burger", ar: "ذا برجر" },
         meta: { en: "Menu site · concept · live", ar: "موقع منيو · نموذج · لايف" },
@@ -165,6 +243,48 @@ window.SITE = {
         tags: { en: ["59 items", "4 boxes", "WhatsApp order"], ar: ["٥٩ صنف", "٤ بوكسات", "طلب واتساب"] },
         img: "burger.jpg",
         link: "https://tarek-hossam-telecom.github.io/za-burger/"
+      },
+      {
+        id: "learncenter",
+        n: "12",
+        shape: "wide",
+        name: { en: "Learn Center", ar: "Learn Center" },
+        meta: { en: "Sample platform · learning centre", ar: "منصة تجريبية · سنتر تعليمي" },
+        blurb: {
+          en: "A learning centre with three branches in Cairo and Giza: 21 courses across the 12 school years, 63 groups with fixed times, booking that ends with a booking number, and a full admin dashboard. Sample content.",
+          ar: "سنتر تعليمي بثلاث فروع في القاهرة والجيزة: ٢١ كورس للـ١٢ صف، و٦٣ مجموعة بمواعيد ثابتة، وحجز بينتهي برقم حجز، ولوحة إدارة كاملة. محتوى تجريبي."
+        },
+        tags: { en: ["21 courses", "3 branches", "Booking", "Admin"], ar: ["٢١ كورس", "٣ فروع", "حجز", "إدارة"] },
+        img: "card-learncenter.jpg",
+        link: "https://learn-center-eg.vercel.app"
+      },
+      {
+        id: "drahmed",
+        n: "13",
+        shape: "wide",
+        name: { en: "Dr. Ahmed ElSayed", ar: "د. أحمد السيد" },
+        meta: { en: "Sample platform · biology & geology", ar: "منصة تجريبية · أحياء وجيولوجيا" },
+        blurb: {
+          en: "A platform for a third-secondary biology and geology teacher: courses, a PDF library that opens inside the page, an exam hall whose questions come from the database, booking, and separate dashboards for the student and the parent. Sample content.",
+          ar: "منصة لمدرس أحياء وجيولوجيا تالتة ثانوي: كورسات، ومكتبة PDF بتفتح جوه الصفحة، وقاعة امتحانات أسئلتها من الداتابيز، وحجز، ولوحة للطالب ولوحة لولي الأمر. محتوى تجريبي."
+        },
+        tags: { en: ["Courses", "PDF library", "Exams", "Parent dashboard"], ar: ["كورسات", "مكتبة PDF", "امتحانات", "لوحة ولي الأمر"] },
+        img: "card-drahmed.jpg",
+        link: "https://dr-ahmed-elsayed.vercel.app"
+      },
+      {
+        id: "icongym",
+        n: "14",
+        shape: "wide",
+        name: { en: "ICON Gym", ar: "ICON Gym" },
+        meta: { en: "Sample site · gym", ar: "موقع تجريبي · جيم" },
+        blurb: {
+          en: "A gym in Ibrahimia, Alexandria: plans, classes, coaches and a join form, in black and green like the place itself. An unofficial preview, not their official page.",
+          ar: "جيم في إبراهيمية الإسكندرية: باقات وكلاسات ومدربين وفورم انضمام، أسود وأخضر على روح المكان. معاينة غير رسمية، مش صفحتهم الرسمية."
+        },
+        tags: { en: ["Plans", "Classes", "Join form"], ar: ["باقات", "كلاسات", "فورم انضمام"] },
+        img: "card-icongym.jpg",
+        link: "https://tarek-hossam-telecom.github.io/icon-gym/"
       }
     ]
   },
@@ -272,7 +392,7 @@ window.SITE = {
     tag: { en: "Websites for small businesses", ar: "مواقع للمشاريع الصغيرة" },
     place: { en: "Alexandria, Egypt — working everywhere", ar: "الإسكندرية، مصر — وبشتغل مع أي مكان" },
     clock: { en: "Local time", ar: "التوقيت المحلي" },
-    rights: { en: "© 2026 — built by me", ar: "© ٢٠٢٦ — اتعمل بإيدي" }
+    rights: { en: "© 2027 — built by me", ar: "© ٢٠٢٧ — اتعمل بإيدي" }
   },
 
   links: {
@@ -280,4 +400,3 @@ window.SITE = {
     email: "mailto:tarekhossamb@gmail.com"
   }
 };
-
